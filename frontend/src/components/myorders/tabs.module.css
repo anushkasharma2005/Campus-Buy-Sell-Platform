@@ -1,0 +1,40 @@
+.tabContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  text-decoration: none;
+  color: black;
+  /* background-color: pink; */
+}
+
+
+.tabContainer li{
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: black;
+  margin: 0;
+  padding: 5px;
+  padding-bottom: 0px;
+  display: inline;
+  margin-right: 1rem;
+}
+
+.tabContainer li:hover{
+  color: black;
+}
+.tabContainer>li>button {
+  color: black;
+  padding: 10px;
+  width: 15rem;
+  cursor: pointer;
+}
+
+
+.tabContainer > li > button[aria-selected="true"] {
+  background-color: rgb(255, 165, 0, 0.8) !important;
+  color: white;
+  border-radius: 5px;
+}
+

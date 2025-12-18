@@ -1,0 +1,59 @@
+.cardContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  width: 60rem;
+  margin: 10px;
+  /* background-color: bisque; */
+  height: 15rem;
+  padding: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.cardBody {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem;
+}
+
+.cardText {
+  font-size: 1.1rem;
+  margin: 2px;
+}
+
+.heading {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin: 2px;
+}
+
+.rightContainer {
+  display: flex;
+  flex-direction: column;
+  /* background-color: royalblue; */
+  justify-content: center;
+  align-items: center;
+  width: 30%;
+  padding: 1rem;
+}
+
+.leftContainer {
+  display: flex;
+  flex-direction: column;
+  /* background-color: blueviolet; */
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 70%;
+  padding: 1rem;
+}
+
+@media screen and (max-width: 768px) {
+  .cardContainer {
+    width: 100%;
+    min-height: 15rem;
+  }
+}

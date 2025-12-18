@@ -1,0 +1,31 @@
+.mainContainer{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 50px;
+      /* background-color: yellow; */
+}
+
+.header{
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      width: 100%;
+      font-size:1.5rem;
+      padding: 1rem;
+      background-color: transparent;
+}
+
+.ordersContainer{
+      display: flex;
+      width: 100%;
+      flex-wrap: wrap;
+      flex-direction: row;
+      justify-content: flex-start;
+      margin-top: 20px;
+      /* background-color: red; */
+      padding: 20px;
+      border-radius: 10px;
+      /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+}

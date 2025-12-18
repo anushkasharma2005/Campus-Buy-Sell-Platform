@@ -1,0 +1,73 @@
+.cardContainer{
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   align-content: center;
+   width: 60rem;
+   margin: 10px;
+   /* background-color: bisque; */
+   height: 15rem;
+   padding: 1rem;
+   border: 1px solid #e0e0e0;
+   border-radius: 5px;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+.cardBody{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   width: 100%;
+   padding: 1rem;
+}
+
+
+.rightContainer{
+   display: flex;
+   flex-direction: column;
+   justify-content:center;
+   align-items: center;
+   width: 30%;
+   padding: 1rem;
+}
+
+
+
+.cardText{
+   font-size: 1.1rem;
+   margin: 2px;
+}
+
+.heading{
+   font-size: 1.7rem;
+   font-weight: 600;
+   color: orange;
+   margin: 2px;
+}
+.custom_button{
+   display: flex;
+   padding: 10px;
+   margin: 10px;
+   align-items: center;
+   justify-content: center;
+   font-size: 1.2rem;
+   font-weight: 500;
+   background-color: orange;
+   color: rgb(79, 76, 76);
+   width: 70%;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+.custom_button:hover{
+   background-color: rgba(255, 165, 0,0.7);
+}
+
+@media screen and (max-width: 768px){
+   .cardContainer{
+         width: 100%;
+         min-height:15rem;
+   }
+
+   
+}

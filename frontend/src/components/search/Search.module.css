@@ -1,0 +1,36 @@
+.mainContainer{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 50px;
+      /* background-color: aqua; */
+}
+
+.searchBarContainer{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      /* background-color: magenta; */
+}
+
+.topContainer{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+      /* background-color: yellow; */
+}
+.itemContainer{
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      /* background-color: red; */
+      width: 100%;
+      justify-content: center;
+      margin-top: 20px;
+}

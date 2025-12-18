@@ -1,0 +1,75 @@
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  /* justify-content: center; */
+  height: 100%;
+  box-shadow: 0px 0px 1px 0px rgba(0,0,0,0.75);
+  /* background-color: tomato; */
+  /* margin-top: 50px; */
+}
+
+
+.inputText{
+   margin: 10px;
+   width: 100%;
+   border-radius: 7px;
+   border: 1px solid grey;
+   padding: 10px;
+   
+   align-items: center;
+}
+
+.formContainer{
+   display: flex;
+   flex-direction: column;
+   padding: 20px;
+   margin: 2%;
+   /* align-items: center;
+   justify-content: center; */
+   height: 50%;
+   width: 80%;
+   /* background-color: yellow; */
+}
+
+.inputDiv{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   /* height: 100%; */
+   min-width: 250px;
+   width: 40%;
+   /* background-color: orangered; */
+}
+
+.formSelectCustom{
+   min-width: 250px;
+   width: 40%;
+   margin-top: 10px;
+   border-radius: 7px;
+   border: 1px solid grey;
+   padding: 10px;
+   align-items: center;
+}
+
+.submitBtn{
+   /* display: flex; */
+   padding: 10px;
+   width: 15%;
+   margin-left: 10%;
+   align-items: center;
+   background-color: orange;
+   color: black;
+   font-size: 17px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   margin-top: 40px;
+}
+.submitBtn:hover{
+   background-color: rgba(255, 165, 0,0.8);
+   color: black;
+
+}
